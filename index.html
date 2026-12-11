@@ -1,0 +1,1006 @@
+x
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Tasnim ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;600;700&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --pink: #e88eaa;
+    --deep: #a94368;
+    --cream: #fffafc;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: #573344;
+    overflow-x: hidden;
+}
+
+button, input {
+    font: inherit;
+}
+
+.arabic {
+    font-family: 'Amiri', serif;
+    direction: rtl;
+}
+
+.hero {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 30px;
+    position: relative;
+    overflow: hidden;
+    background: radial-gradient(circle, white, #f8dce6);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    animation: rise 1.2s ease;
+}
+
+.hero h1 {
+    font: 600 clamp(4rem, 12vw, 8.5rem) 'Cormorant Garamond', serif;
+    color: #9d4568;
+    margin: 22px 0;
+}
+
+.hero-sub {
+    font: italic 1.6rem 'Cormorant Garamond', serif;
+}
+
+.hero .arabic {
+    font-size: 1.4rem;
+    color: #a45c78;
+    margin: 20px;
+}
+
+.eyebrow {
+    color: var(--deep);
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.primary, .choice {
+    border: none;
+    border-radius: 40px;
+    padding: 15px 25px;
+    cursor: pointer;
+    transition: .25s;
+}
+
+.primary {
+    background: linear-gradient(135deg, #d77d9d, #a94368);
+    color: white;
+    margin-top: 20px;
+}
+
+.primary:hover, .choice:hover {
+    transform: translateY(-3px);
+}
+
+.heart {
+    position: absolute;
+    color: #d98aa6;
+    opacity: .6;
+    animation: float 8s infinite ease-in-out;
+    pointer-events: none;
+}
+
+@keyframes float {
+    50% { transform: translateY(-30px); }
+}
+
+@keyframes rise {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 17px;
+    background: #fffaf2ee;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #f3dce4;
+}
+
+nav a {
+    text-decoration: none;
+    color: #875267;
+    font-size: 12px;
+    font-weight: bold;
+    transition: .2s;
+}
+
+nav a:hover {
+    color: var(--pink);
+}
+
+section {
+    padding: 90px 22px;
+    scroll-margin-top: 75px;
+}
+
+.wrap {
+    max-width: 1050px;
+    margin: auto;
+}
+
+.section-tag {
+    text-align: center;
+    color: var(--deep);
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.section-title {
+    text-align: center;
+    font: 600 clamp(2.8rem, 7vw, 5rem) 'Cormorant Garamond', serif;
+    color: #9d4568;
+    margin: 15px 0;
+}
+
+.section-ar {
+    text-align: center;
+    font: 1.5rem 'Amiri', serif;
+    color: #a45c78;
+    margin-bottom: 35px;
+}
+
+/* OUR STORY */
+
+.story {
+    background: white;
+}
+
+.story-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+.story-copy {
+    font: 1.3rem/1.8 'Cormorant Garamond', serif;
+    color: #795265;
+}
+
+.photo-frame {
+    padding: 12px;
+    background: white;
+    border: 1px solid #f1d6e0;
+    box-shadow: 0 20px 60px #a9436812;
+    transform: rotate(2deg);
+}
+
+.photo-frame img {
+    width: 100%;
+    aspect-ratio: 4/5;
+    object-fit: cover;
+}
+
+.upload-hint {
+    font-size: 12px;
+    color: #9b7282;
+    text-align: center;
+    margin: 12px;
+}
+
+.file-input {
+    max-width: 100%;
+    padding: 10px;
+    color: #875267;
+}
+
+/* MEMORIES */
+
+.memories {
+    background: linear-gradient(#fff5f8, #fffafc);
+}
+
+.timeline {
+    max-width: 760px;
+    margin: 40px auto;
+}
+
+.memory {
+    background: white;
+    padding: 25px;
+    border: 1px solid #f3dce4;
+    border-radius: 18px;
+    margin: 20px 0;
+    box-shadow: 0 12px 35px #a9436810;
+    transition: transform .3s;
+}
+
+.memory:hover {
+    transform: translateY(-5px);
+}
+
+.memory h3 {
+    font: 600 30px 'Cormorant Garamond', serif;
+    color: #a34e70;
+    margin-bottom: 10px;
+}
+
+.memory p {
+    line-height: 1.7;
+}
+
+/* SPECIAL 12/12 DAY */
+
+.special-day {
+    text-align: center;
+    background: linear-gradient(135deg, #fff0f5, #fffafc, #f9dce7);
+    position: relative;
+    overflow: hidden;
+}
+
+.special-card {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 55px 30px;
+    background: #ffffffdf;
+    border: 1px solid #f0cbd8;
+    border-radius: 30px;
+    box-shadow: 0 20px 60px #a9436817;
+    animation: rise 1.2s ease;
+}
+
+.special-heart {
+    font-size: 65px;
+    display: block;
+    animation: pulse 2s infinite;
+}
+
+.special-card h2 {
+    font: 600 clamp(3rem, 8vw, 5rem) 'Cormorant Garamond', serif;
+    color: #9d4568;
+    margin: 20px 0;
+}
+
+.special-card p {
+    font: 1.35rem/1.9 'Cormorant Garamond', serif;
+    color: #795265;
+}
+
+.special-card .arabic {
+    font-size: 1.6rem;
+    color: #a94368;
+    margin-top: 25px;
+}
+
+.special-footer {
+    margin-top: 30px;
+    color: #a94368;
+    font: 1.3rem 'Cormorant Garamond', serif;
+}
+
+/* GALLERY */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.gallery img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border: 5px solid white;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px #a9436815;
+    transition: transform .3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.04);
+}
+
+.gallery-controls {
+    text-align: center;
+    margin-top: 25px;
+}
+
+/* PROPOSAL */
+
+.proposal {
+    text-align: center;
+    background: radial-gradient(circle, white, #fdeaf1);
+}
+
+.proposal-card {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 50px 25px;
+    background: #ffffffdf;
+    border: 1px solid #f0cbd8;
+    border-radius: 30px;
+    box-shadow: 0 25px 80px #a9436817;
+}
+
+.ring {
+    font-size: 70px;
+    display: block;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    50% { transform: scale(1.08); }
+}
+
+.proposal h2 {
+    font: 600 clamp(2.8rem, 8vw, 5.6rem) 'Cormorant Garamond', serif;
+    color: #9d4568;
+    margin: 20px 0;
+}
+
+.proposal p {
+    font: 1.4rem 'Amiri', serif;
+    color: #9a5873;
+}
+
+.proposal-copy {
+    font: 1.2rem/1.7 'Cormorant Garamond', serif;
+    margin-top: 15px;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    min-height: 65px;
+}
+
+.choice {
+    background: #b85f80;
+    color: white;
+    min-width: 175px;
+}
+
+.choice.secondary {
+    background: white;
+    color: #9d4568;
+    border: 1px solid #e9b7c8;
+}
+
+/* RUNAWAY BUTTON */
+
+#noButton {
+    position: relative;
+    z-index: 2;
+    touch-action: manipulation;
+}
+
+#noButton.running {
+    position: fixed;
+    z-index: 9999;
+    transition: left .18s ease, top .18s ease;
+}
+
+#response {
+    min-height: 45px;
+    margin-top: 25px;
+    font: 1.5rem 'Amiri', serif;
+    color: #9d4568;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 35px;
+    background: white;
+    color: #a77a8c;
+}
+
+/* MUSIC */
+
+.music-controls {
+    position: fixed;
+    right: 15px;
+    bottom: 15px;
+    z-index: 8;
+    display: flex;
+    gap: 8px;
+}
+
+.music-controls button {
+    border: 1px solid #eccbd7;
+    background: white;
+    padding: 12px;
+    border-radius: 30px;
+    color: #94516c;
+    cursor: pointer;
+    box-shadow: 0 5px 20px #a9436815;
+}
+
+/* MOBILE */
+
+@media(max-width:700px) {
+    section {
+        padding: 70px 18px;
+    }
+
+    .story-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav {
+        gap: 13px;
+        padding: 14px 8px;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    .music-controls {
+        right: 8px;
+        bottom: 8px;
+    }
+
+    .special-card {
+        padding: 35px 18px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+
+<header class="hero">
+
+    <span class="heart" style="top:18%;left:12%;font-size:30px">♡</span>
+    <span class="heart" style="top:25%;right:13%;font-size:42px">♥</span>
+    <span class="heart" style="bottom:18%;left:20%;font-size:24px">♡</span>
+    <span class="heart" style="bottom:25%;right:18%;font-size:35px">♥</span>
+
+    <div class="hero-content">
+
+        <div class="eyebrow">A LITTLE SOMETHING FOR YOU</div>
+
+        <h1>Tasnim<span style="color:#d98aa6">.</span></h1>
+
+        <p class="hero-sub">
+            Some questions deserve a beautiful moment.
+        </p>
+
+        <p class="arabic">
+            عندي ليك حكاية صغيرة وحاجة مميزة ❤️
+        </p>
+
+        <button class="primary"
+            onclick="document.getElementById('story').scrollIntoView({behavior:'smooth'})">
+            Open Your Surprise ♡
+        </button>
+
+    </div>
+</header>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <a href="#story">OUR STORY</a>
+    <a href="#memories">MEMORIES</a>
+    <a href="#special-day">12/12 ❤️</a>
+    <a href="#gallery">GALLERY</a>
+    <a href="#proposal">THE QUESTION</a>
+</nav>
+
+<!-- OUR STORY -->
+
+<section class="story" id="story">
+
+    <div class="wrap">
+
+        <div class="section-tag">A STORY CLOSE TO MY HEART</div>
+
+        <h2 class="section-title">Our Little World</h2>
+
+        <div class="section-ar">
+            حكايتنا وذكرياتنا الحلوة
+        </div>
+
+        <div class="story-grid">
+
+            <div class="story-copy">
+
+                <p>Dear Tasnim, ❤️</p>
+
+                <br>
+
+                <p>
+                    I made this little corner of the internet just for you.
+                    Every memory has its own place,
+                    every smile is worth remembering,
+                    and every chapter is special in its own way.
+                </p>
+
+                <br>
+
+                <p class="arabi">
+                  ahla bik binty fi ri7la hethi
+                  nchlh y3jbik lkado sa8roun hethe n7ibk brcha 
+                  wn3ch9ik wn5f 3lik w3ini dima 3lik la tthr wydi 
+                  dima mchdiytik nijbdik w9it ti7a mn5lihech bik 
+                  dima m3ak rani 
+
+                </p>
+
+                <br>
+
+                <p>
+                    And this is only the beginning...
+                </p>
+
+            </div>
+
+            <div>
+
+                <div class="photo-frame">
+                    <img id="mainPhoto"
+                    src="photo1.jpg"
+                    alt="Romantic flowers">
+                </div>
+
+            
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- MEMORIES -->
+
+<section class="memories" id="memories">
+
+    <div class="wrap">
+
+        <div class="section-tag">THE MOMENTS THAT MATTER</div>
+
+        <h2 class="section-title">Beautiful Memories</h2>
+
+        <div class="section-ar">
+            ذكريات نحبّوها وما ننساوهاش
+        </div>
+
+        <div class="timeline">
+
+            <article class="memory">
+                <h3>30 October 2025 ❤️</h3>
+                <p>
+                    The beginning of our story.
+                    A date that will always have a special place in my heart.
+                </p>
+                <p class="arabic">
+                    30 أكتوبر 2025، نهار بداية حكايتنا،
+                    تاريخ عنده مكانة خاصة في قلبي.
+                </p>
+            </article>
+
+            <article class="memory">
+                <h3>A Favourite Day 🌸</h3>
+                <p>
+                  awil nhr 93dit fih bjnbik fi blasitna w5zrt l3inik
+                   kifh ylo9o lin thbilit w7chimt bkoli 
+                </p>
+                
+            </article>
+
+            <article class="memory">
+                <h3>Little Things 💕</h3>
+                <p>
+                  nhrt ljrina t7t lmtr wrw7na flels mnf5a zuz cute wl3bna wjrina .
+                </p>
+                
+            </article>
+
+            <article class="memory">
+                <h3>More to Come ✨</h3>
+                <p>
+                    There are still so many memories
+                    waiting for us in the future.
+                </p>
+                <p class="arabic">
+                    وما زال قدّامنا برشا ذكريات حلوة إن شاء الله.
+                </p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- SPECIAL 12/12 DAY -->
+
+<section class="special-day" id="special-day">
+
+    <div class="wrap">
+
+        <div class="section-tag">
+            A DAY TO CELEBRATE LOVE
+        </div>
+
+        <h2 class="section-title">December 12</h2>
+
+        <div class="section-ar">
+            12 ديسمبر، يوم للحب ❤️
+        </div>
+
+        <div class="special-card">
+
+            <span class="special-heart">❤️</span>
+
+            <div class="eyebrow">
+                A SPECIAL DAY FOR US
+            </div>
+
+            <h2>12 / 12</h2>
+
+            <p>
+                ila 7ob 9lbi wmalethi l2amin tasnim ,
+                lyoum nhr 12/12 hoya nhr momayz fil 3am hethe 
+                y3tbrouh nhr l7ob alh wa3lem mnich behi fil 7ajet
+                hethom 7bit n9dmlik lmow9a3 hethe 3la 5trik a3z insen 
+                l9lbi a7n insen 3liya we9fa bjnbi nsitik fi chhr li fet hethe t3with 
+                lih hoya wnchlh y3jbik wyfr7ik n7ibkkkkk brcha wnmout 3lik wn3ch9ikkk 
+                
+            </p>
+
+            
+            <div class="special-footer">
+                Forever a beautiful part of my story. 💗
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery">
+
+    <div class="wrap">
+
+        <div class="section-tag">A COLLECTION OF SMILES</div>
+
+        <h2 class="section-title">Our Gallery</h2>
+
+        <div class="section-ar">
+            hethom chwya min tswrna m3a b3thna kol wa7da t3br 3la 7aja 
+        </div>
+
+        <div class="gallery" id="galleryGrid">
+
+            <img src="photo2.jpg"
+                alt="Memory 1">
+
+            <img src="photo3.jpg"
+                alt="Memory 2">
+
+            <img src="photo4.jpg"
+                alt="Memory 3">
+
+        </div>
+
+        
+
+    </div>
+</section>
+
+<!-- MARRIAGE PROPOSAL -->
+
+<section class="proposal" id="proposal">
+
+    <div class="wrap">
+
+        <div class="section-tag">ONE IMPORTANT QUESTION</div>
+
+        <div class="proposal-card">
+
+            <span class="ring">💍</span>
+
+            <div class="eyebrow">FOR TASNIM, WITH CARE</div>
+
+            
+
+            <p>
+              b3d li sar binetna tw n7na s7i7 b3id ama n7ibk t3rf li rak mizilt meliya 3ini w9lbi wkol chy 
+              <br> wn7ibk 3l5r akthir mili ttswr ena mizilt mit2kid li ett t7ibni wett mit2kda li ena n7ibk 3l5r 
+              <br> wett 3rfa li ena mnjimch n3ich m5irik wett zeda w3rf li 9lobna malehom ken b3thom wkol we7d fina ktif lil le5rr 
+              <br> bimonesbt nhr hethe 12/12/2026 n7ibk t3rf li lbi mzel m7loul w7bib nrj3lik wn3rs bik 
+              <br><h2> njmo nkmlo 9iset 7obna m3a b3thna wn3rso bb3thna wn3icho 3l 7lwo wil mor  m3a b3thna wn9awmo dinya hethi </h2>
+            </p>
+
+            <div class="proposal-copy">
+                You make the future feel full of possibilities.
+                I would love to keep building beautiful memories
+                together, one day at a time.
+            </div>
+
+            <div class="choices">
+
+                <button class="choice" id="yesButton"
+                    onclick="answerYes()">
+                    YES, I WOULD LOVE TO ❤️
+                </button>
+
+                <button class="choice secondary" id="noButton"
+                    type="button">
+                    I NEED TIME
+                </button>
+
+            </div>
+
+            <div id="response" aria-live="polite"></div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    Made with care, just for Tasnim ❤️
+    <br>
+    <span class="arabic">5dmt hethe lkol bkol johd w7ob lik et hethe li ajliki </span>
+</footer>
+
+<!-- MUSIC CONTROLS -->
+<script>
+// KEEP TRACK OF TEMPORARY FILE URLS
+let photoURLs = [];
+let musicURL = null;
+
+// CHANGE MAIN PHOTO
+function loadMainPhoto(event) {
+
+    const file = event.target.files[0];
+
+    if (!file) return;
+
+    const photo = document.getElementById('mainPhoto');
+
+    if (photo.dataset.objectUrl) {
+        URL.revokeObjectURL(photo.dataset.objectUrl);
+    }
+
+    const url = URL.createObjectURL(file);
+
+    photo.src = url;
+    photo.dataset.objectUrl = url;
+}
+
+// ADD PHOTOS TO GALLERY
+function addPhotos(event) {
+
+    const gallery = document.getElementById('galleryGrid');
+
+    [...event.target.files].forEach(file => {
+
+        if (!file.type.startsWith('image/')) return;
+
+        const img = document.createElement('img');
+        const url = URL.createObjectURL(file);
+
+        photoURLs.push(url);
+
+        img.src = url;
+        img.alt = 'Our memory';
+
+        gallery.appendChild(img);
+
+    });
+
+    event.target.value = '';
+}
+
+// LOAD MUSIC
+function loadMusic(event) {
+
+    const file = event.target.files[0];
+
+    if (!file) return;
+
+    if (!file.type.startsWith('audio/')) {
+        alert('Please choose an audio file.');
+        return;
+    }
+
+    const audio = document.getElementById('music');
+
+    if (musicURL) {
+        URL.revokeObjectURL(musicURL);
+    }
+
+    musicURL = URL.createObjectURL(file);
+    audio.src = musicURL;
+
+    audio.play().then(() => {
+
+        document.getElementById('musicButton').textContent =
+            'Pause Music';
+
+    }).catch(() => {
+
+        document.getElementById('musicButton').textContent =
+            'Play Music';
+
+    });
+
+}
+
+// PLAY / PAUSE MUSIC
+function toggleMusic() {
+
+    const audio = document.getElementById('music');
+    const button = document.getElementById('musicButton');
+
+    if (!audio.src) {
+        document.getElementById('musicFile').click();
+        return;
+    }
+
+    if (audio.paused) {
+
+        audio.play().then(() => {
+            button.textContent = 'Pause Music';
+        }).catch(() => {
+            button.textContent = 'Play Music';
+        });
+
+    } else {
+
+        audio.pause();
+        button.textContent = 'Play Music';
+
+    }
+
+}
+
+// UPDATE MUSIC BUTTON WHEN AUDIO ENDS OR PAUSES
+document.getElementById('music').addEventListener('pause', () => {
+    document.getElementById('musicButton').textContent = 'Play Music';
+});
+
+document.getElementById('music').addEventListener('play', () => {
+    document.getElementById('musicButton').textContent = 'Pause Music';
+});
+
+// THE RUNAWAY BUTTON
+const noButton = document.getElementById('noButton');
+
+function moveNoButton(event) {
+
+    if (event) {
+        event.preventDefault();
+    }
+
+    noButton.classList.add('running');
+
+    const margin = 15;
+
+    const maxX = Math.max(
+        margin,
+        window.innerWidth - noButton.offsetWidth - margin
+    );
+
+    const maxY = Math.max(
+        margin,
+        window.innerHeight - noButton.offsetHeight - margin
+    );
+
+    const x = margin + Math.random() * (maxX - margin);
+    const y = margin + Math.random() * (maxY - margin);
+
+    noButton.style.left = x + 'px';
+    noButton.style.top = y + 'px';
+
+}
+
+// COMPUTER: MOUSE APPROACH
+noButton.addEventListener('pointerenter', moveNoButton);
+
+// PHONE: TOUCH
+noButton.addEventListener('pointerdown', moveNoButton);
+
+// EXTRA CLICK PROTECTION
+noButton.addEventListener('click', moveNoButton);
+
+// KEEP BUTTON INSIDE SCREEN AFTER RESIZING
+window.addEventListener('resize', () => {
+
+    if (!noButton.classList.contains('running')) return;
+
+    const maxX = window.innerWidth - noButton.offsetWidth - 15;
+    const maxY = window.innerHeight - noButton.offsetHeight - 15;
+
+    const x = Math.max(15, Math.min(parseFloat(noButton.style.left), maxX));
+    const y = Math.max(15, Math.min(parseFloat(noButton.style.top), maxY));
+
+    noButton.style.left = x + 'px';
+    noButton.style.top = y + 'px';
+
+});
+
+// YES BUTTON
+function answerYes() {
+
+    const response = document.getElementById('response');
+
+    response.innerHTML =
+        'You made this moment unforgettable, Tasnim! ❤️💍<br>' +
+        'Our next chapter starts with a beautiful yes.';
+
+    noButton.style.display = 'none';
+
+    document.getElementById('yesButton').textContent =
+        'A BEAUTIFUL MOMENT ❤️';
+
+    document.getElementById('yesButton').disabled = true;
+
+}
+
+// CLEAN UP TEMPORARY FILE URLS WHEN LEAVING
+window.addEventListener('pagehide', () => {
+
+    photoURLs.forEach(url => URL.revokeObjectURL(url));
+
+    if (musicURL) {
+        URL.revokeObjectURL(musicURL);
+    }
+
+});
+
+</script>
+
+</body>
+</html>
